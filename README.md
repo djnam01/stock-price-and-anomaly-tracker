@@ -119,3 +119,11 @@ This is intentionally a simple, explainable statistical method rather than a
 black-box model; it needs no training data, runs instantly, and is easy to
 justify and extend (e.g. swap in an isolation forest or a proper time-series
 model).
+
+---
+
+## License
+
+This project is released under the MIT License.
+
+Feel free to use it for personal or commercial projects.
